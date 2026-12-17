@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Volen — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #07080a;
+      --surface: #111419;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #e9edf3;
+      --muted: #98a2b3;
+      --accent: #38bdf8;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 1.75rem; margin-bottom: 4px; }
+    h2 { margin-top: 2.2rem; padding-bottom: 6px; border-bottom: 1px solid var(--border); color: var(--accent); }
+    h3 { margin-top: 1.4rem; }
+    p, li { color: #d0d7e2; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    .box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 16px 18px; margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <p><a href="./index.html">&larr; Volen Home</a></p>
+    <h1>Volen — Privacy Policy / Gizlilik Politikası</h1>
+    <p class="meta">Last updated / Son güncelleme: December 17, 2026 &middot; Developer: Eray Simsek</p>
+
+    <div class="box">
+      <strong>Summary:</strong> Volen communicates directly between your device and official Volvo Cars APIs.
+      We do not operate a tracking server, we do not sell or share your vehicle data, and we do not show third-party ads.
+    </div>
+
+    <h2>English</h2>
+
+    <h3>1. Information Volen Accesses</h3>
+    <p>When you sign in with your Volvo ID via OAuth 2.0 (PKCE), Volen requests only the official Volvo Cars API scopes needed for the features you use:</p>
+    <ul>
+      <li><strong>Vehicle Identity &amp; Status:</strong> VIN, model, odometer, door/window/lock state, tire pressure warnings, and workshop diagnostics via Volvo Connected Vehicle API v2.</li>
+      <li><strong>Energy &amp; Charging:</strong> Battery charge level, electric range, charger connection, and charging status via Volvo Energy API v2.</li>
+      <li><strong>Vehicle Location:</strong> Last parked coordinates via Volvo Location API v1, used solely to display your car on the map, resolve its street address, and power the Car Finder compass.</li>
+      <li><strong>Remote Commands:</strong> Lock/unlock, cabin climatization start/stop, and honk/flash, triggered only when you tap a control or configure a departure schedule.</li>
+    </ul>
+
+    <h3>2. Where Your Data Is Stored</h3>
+    <ul>
+      <li>All OAuth tokens, preferences, schedules, and cached vehicle telemetry are stored <strong>locally on your device</strong> (and synced directly to your paired Wear OS smartwatch over Google Play Services Wearable DataLayer).</li>
+      <li>The Volen developer does <strong>not</strong> collect, store, or have access to your Volvo ID password, OAuth tokens, VIN, or vehicle GPS location on any external developer database.</li>
+    </ul>
+
+    <h3>3. Third-Party Services Used</h3>
+    <ul>
+      <li><strong>Volvo Cars APIs</strong> (<a href="https://www.volvocars.com/intl/legal/privacy">Volvo Privacy Notice</a>): Vehicle authentication, telemetry, and remote commands.</li>
+      <li><strong>Google Maps</strong> (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>): Map rendering and optional external charging station search.</li>
+      <li><strong>Open-Meteo, OSRM, Photon / OpenStreetMap Nominatim:</strong> Anonymous weather, terrain elevation, route geometry, and reverse geocoding queries using coordinates only (no personal identifiers or VINs are ever sent).</li>
+    </ul>
+
+    <h3>4. Data Deletion &amp; Revoking Access</h3>
+    <p>
+      You can sign out and clear all local tokens inside Volen at any time, uninstall the app to erase all on-device data,
+      or revoke Volen's access directly from your Volvo ID account settings. For privacy inquiries, email
+      <a href="mailto:smskery@gmail.com">smskery@gmail.com</a>.
+    </p>
+
+    <h2>Türkçe</h2>
+
+    <h3>1. Erişilen Veriler</h3>
+    <p>Volvo ID hesabınızla OAuth 2.0 (PKCE) üzerinden giriş yaptığınızda Volen yalnızca kullandığınız özellikler için gerekli resmi Volvo API verilerine erişir:</p>
+    <ul>
+      <li><strong>Araç Durumu ve Telemetri:</strong> VIN, model, kilometre, kapı/cam/kilit durumu, lastik ve bakım uyarıları (Volvo Connected Vehicle API v2).</li>
+      <li><strong>Enerji ve Şarj:</strong> Batarya yüzdesi, tahmini menzil, şarj kablosu ve şarj durumu (Volvo Energy API v2).</li>
+      <li><strong>Araç Konumu:</strong> Son park koordinatları (Volvo Location API v1); yalnızca haritada gösterim, adres çözümleme ve Aracımı Bul pusulası için kullanılır.</li>
+      <li><strong>Uzaktan Komutlar:</strong> Yalnızca sizin tetiklediğiniz veya zamanladığınız kilit, klima ve korna/far komutları.</li>
+    </ul>
+
+    <h3>2. Verilerin Saklanması ve Gizlilik</h3>
+    <ul>
+      <li>OAuth erişim jetonları, ayarlar ve araç verileri <strong>yalnızca kendi cihazınızda</strong> saklanır (eşleştirilmiş Wear OS saatinize doğrudan cihazlar arası Wearable DataLayer ile iletilir).</li>
+      <li>Geliştirici tarafında kullanıcıların Volvo ID şifrelerini, jetonlarını, VIN bilgisini veya konumunu toplayan harici bir sunucu ya da veritabanı bulunmaz; üçüncü taraf reklam veya takip SDK'sı kullanılmaz.</li>
+    </ul>
+
+    <h3>3. Erişimi İptal Etme ve İletişim</h3>
+    <p>
+      Uygulama içinden çıkış yaparak veya uygulamayı kaldırarak cihazdaki tüm verileri anında silebilir, Volvo ID hesap ayarlarınızdan
+      Volen yetkisini dilediğiniz zaman iptal edebilirsiniz. Gizlilik talepleriniz için:
+      <a href="mailto:smskery@gmail.com">smskery@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
